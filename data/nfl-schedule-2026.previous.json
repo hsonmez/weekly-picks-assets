@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-11-22T19:39:04Z",
+  "generatedAt": "2026-12-02T02:27:17Z",
   "weeks": {
     "1": [
       {
@@ -3017,6 +3017,21 @@
         "kickoffTimestamp": 1797184800000
       },
       {
+        "gameId": "2026_14_KC_CIN",
+        "away": {
+          "abbreviation": "KC",
+          "name": "Kansas City Chiefs"
+        },
+        "home": {
+          "abbreviation": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        "gameday": "2026-12-13",
+        "gametime": "13:00",
+        "weekday": "Sunday",
+        "kickoffTimestamp": 1797184800000
+      },
+      {
         "gameId": "2026_14_NO_CAR",
         "away": {
           "abbreviation": "NO",
@@ -3075,21 +3090,6 @@
         "gametime": "16:05",
         "weekday": "Sunday",
         "kickoffTimestamp": 1797195900000
-      },
-      {
-        "gameId": "2026_14_KC_CIN",
-        "away": {
-          "abbreviation": "KC",
-          "name": "Kansas City Chiefs"
-        },
-        "home": {
-          "abbreviation": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        "gameday": "2026-12-13",
-        "gametime": "16:25",
-        "weekday": "Sunday",
-        "kickoffTimestamp": 1797197100000
       },
       {
         "gameId": "2026_14_LA_SF",
