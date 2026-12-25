@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-12-02T02:27:17Z",
+  "generatedAt": "2026-12-15T13:55:33Z",
   "weeks": {
     "1": [
       {
@@ -3456,6 +3456,36 @@
         "kickoffTimestamp": 1798247700000
       },
       {
+        "gameId": "2026_16_CIN_IND",
+        "away": {
+          "abbreviation": "CIN",
+          "name": "Cincinnati Bengals"
+        },
+        "home": {
+          "abbreviation": "IND",
+          "name": "Indianapolis Colts"
+        },
+        "gameday": "2026-12-26",
+        "gametime": "16:30",
+        "weekday": "Saturday",
+        "kickoffTimestamp": 1798320600000
+      },
+      {
+        "gameId": "2026_16_WAS_MIN",
+        "away": {
+          "abbreviation": "WAS",
+          "name": "Washington Commanders"
+        },
+        "home": {
+          "abbreviation": "MIN",
+          "name": "Minnesota Vikings"
+        },
+        "gameday": "2026-12-26",
+        "gametime": "20:00",
+        "weekday": "Saturday",
+        "kickoffTimestamp": 1798333200000
+      },
+      {
         "gameId": "2026_16_ARI_NO",
         "away": {
           "abbreviation": "ARI",
@@ -3479,21 +3509,6 @@
         "home": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
-        },
-        "gameday": "2026-12-27",
-        "gametime": "13:00",
-        "weekday": "Sunday",
-        "kickoffTimestamp": 1798394400000
-      },
-      {
-        "gameId": "2026_16_CIN_IND",
-        "away": {
-          "abbreviation": "CIN",
-          "name": "Cincinnati Bengals"
-        },
-        "home": {
-          "abbreviation": "IND",
-          "name": "Indianapolis Colts"
         },
         "gameday": "2026-12-27",
         "gametime": "13:00",
@@ -3554,21 +3569,6 @@
         "home": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
-        },
-        "gameday": "2026-12-27",
-        "gametime": "13:00",
-        "weekday": "Sunday",
-        "kickoffTimestamp": 1798394400000
-      },
-      {
-        "gameId": "2026_16_WAS_MIN",
-        "away": {
-          "abbreviation": "WAS",
-          "name": "Washington Commanders"
-        },
-        "home": {
-          "abbreviation": "MIN",
-          "name": "Minnesota Vikings"
         },
         "gameday": "2026-12-27",
         "gametime": "13:00",
