@@ -7,6 +7,7 @@ import argparse
 import csv
 import io
 import json
+import math
 import shutil
 import sys
 import tempfile
@@ -105,6 +106,19 @@ def team(abbreviation: str) -> dict:
     }
 
 
+def optional_spread_line(value: str | None) -> float | None:
+    """Preserve a finite source spread; unavailable odds never block games."""
+    if value is None or not str(value).strip():
+        return None
+
+    try:
+        spread = float(value)
+    except (TypeError, ValueError, OverflowError):
+        return None
+
+    return spread if math.isfinite(spread) else None
+
+
 def build_schedule(
     csv_text: str,
     season: int,
@@ -158,6 +172,7 @@ def build_schedule(
 
         built_game = {
             "gameId": game_id,
+            "spreadLine": optional_spread_line(row.get("spread_line")),
             "away": team(row["away_team"]),
             "home": team(row["home_team"]),
             "gameday": gameday,
