@@ -2,11 +2,12 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-12-25T05:59:20Z",
+  "generatedAt": "2026-12-28T17:16:30Z",
   "weeks": {
     "1": [
       {
         "gameId": "2026_01_NE_SEA",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -22,6 +23,7 @@
       },
       {
         "gameId": "2026_01_SF_LA",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -37,6 +39,7 @@
       },
       {
         "gameId": "2026_01_ATL_PIT",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -52,6 +55,7 @@
       },
       {
         "gameId": "2026_01_BAL_IND",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -67,6 +71,7 @@
       },
       {
         "gameId": "2026_01_BUF_HOU",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -82,6 +87,7 @@
       },
       {
         "gameId": "2026_01_CHI_CAR",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -97,6 +103,7 @@
       },
       {
         "gameId": "2026_01_CLE_JAX",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -112,6 +119,7 @@
       },
       {
         "gameId": "2026_01_NO_DET",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -127,6 +135,7 @@
       },
       {
         "gameId": "2026_01_NYJ_TEN",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -142,6 +151,7 @@
       },
       {
         "gameId": "2026_01_TB_CIN",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -157,6 +167,7 @@
       },
       {
         "gameId": "2026_01_ARI_LAC",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -172,6 +183,7 @@
       },
       {
         "gameId": "2026_01_GB_MIN",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -187,6 +199,7 @@
       },
       {
         "gameId": "2026_01_MIA_LV",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -202,6 +215,7 @@
       },
       {
         "gameId": "2026_01_WAS_PHI",
+        "spreadLine": 6.0,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -217,6 +231,7 @@
       },
       {
         "gameId": "2026_01_DAL_NYG",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -232,6 +247,7 @@
       },
       {
         "gameId": "2026_01_DEN_KC",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -249,6 +265,7 @@
     "2": [
       {
         "gameId": "2026_02_DET_BUF",
+        "spreadLine": 5.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -264,6 +281,7 @@
       },
       {
         "gameId": "2026_02_CAR_ATL",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -279,6 +297,7 @@
       },
       {
         "gameId": "2026_02_CIN_HOU",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -294,6 +313,7 @@
       },
       {
         "gameId": "2026_02_CLE_TB",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -309,6 +329,7 @@
       },
       {
         "gameId": "2026_02_GB_NYJ",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -324,6 +345,7 @@
       },
       {
         "gameId": "2026_02_MIN_CHI",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -339,6 +361,7 @@
       },
       {
         "gameId": "2026_02_NO_BAL",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -354,6 +377,7 @@
       },
       {
         "gameId": "2026_02_PHI_TEN",
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -369,6 +393,7 @@
       },
       {
         "gameId": "2026_02_PIT_NE",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -384,6 +409,7 @@
       },
       {
         "gameId": "2026_02_JAX_DEN",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -399,6 +425,7 @@
       },
       {
         "gameId": "2026_02_LV_LAC",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -414,6 +441,7 @@
       },
       {
         "gameId": "2026_02_MIA_SF",
+        "spreadLine": 12.5,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -429,6 +457,7 @@
       },
       {
         "gameId": "2026_02_SEA_ARI",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -444,6 +473,7 @@
       },
       {
         "gameId": "2026_02_WAS_DAL",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -459,6 +489,7 @@
       },
       {
         "gameId": "2026_02_IND_KC",
+        "spreadLine": 6.0,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -474,6 +505,7 @@
       },
       {
         "gameId": "2026_02_NYG_LA",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -491,6 +523,7 @@
     "3": [
       {
         "gameId": "2026_03_ATL_GB",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -506,6 +539,7 @@
       },
       {
         "gameId": "2026_03_CAR_CLE",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -521,6 +555,7 @@
       },
       {
         "gameId": "2026_03_CIN_PIT",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -536,6 +571,7 @@
       },
       {
         "gameId": "2026_03_HOU_IND",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -551,6 +587,7 @@
       },
       {
         "gameId": "2026_03_KC_MIA",
+        "spreadLine": -10.0,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -566,6 +603,7 @@
       },
       {
         "gameId": "2026_03_LAC_BUF",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -581,6 +619,7 @@
       },
       {
         "gameId": "2026_03_NE_JAX",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -596,6 +635,7 @@
       },
       {
         "gameId": "2026_03_NYJ_DET",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -611,6 +651,7 @@
       },
       {
         "gameId": "2026_03_SEA_WAS",
+        "spreadLine": -8.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -626,6 +667,7 @@
       },
       {
         "gameId": "2026_03_TEN_NYG",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -641,6 +683,7 @@
       },
       {
         "gameId": "2026_03_ARI_SF",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -656,6 +699,7 @@
       },
       {
         "gameId": "2026_03_MIN_TB",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -671,6 +715,7 @@
       },
       {
         "gameId": "2026_03_BAL_DAL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -686,6 +731,7 @@
       },
       {
         "gameId": "2026_03_LV_NO",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -701,6 +747,7 @@
       },
       {
         "gameId": "2026_03_LA_DEN",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -716,6 +763,7 @@
       },
       {
         "gameId": "2026_03_PHI_CHI",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -733,6 +781,7 @@
     "4": [
       {
         "gameId": "2026_04_PIT_CLE",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -748,6 +797,7 @@
       },
       {
         "gameId": "2026_04_IND_WAS",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -763,6 +813,7 @@
       },
       {
         "gameId": "2026_04_ARI_NYG",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -778,6 +829,7 @@
       },
       {
         "gameId": "2026_04_DAL_HOU",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -793,6 +845,7 @@
       },
       {
         "gameId": "2026_04_GB_TB",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -808,6 +861,7 @@
       },
       {
         "gameId": "2026_04_JAX_CIN",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -823,6 +877,7 @@
       },
       {
         "gameId": "2026_04_LA_PHI",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -838,6 +893,7 @@
       },
       {
         "gameId": "2026_04_NE_BUF",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -853,6 +909,7 @@
       },
       {
         "gameId": "2026_04_NYJ_CHI",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -868,6 +925,7 @@
       },
       {
         "gameId": "2026_04_TEN_BAL",
+        "spreadLine": 11.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -883,6 +941,7 @@
       },
       {
         "gameId": "2026_04_MIA_MIN",
+        "spreadLine": 10.0,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -898,6 +957,7 @@
       },
       {
         "gameId": "2026_04_DEN_SF",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -913,6 +973,7 @@
       },
       {
         "gameId": "2026_04_KC_LV",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -928,6 +989,7 @@
       },
       {
         "gameId": "2026_04_LAC_SEA",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -943,6 +1005,7 @@
       },
       {
         "gameId": "2026_04_DET_CAR",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -958,6 +1021,7 @@
       },
       {
         "gameId": "2026_04_ATL_NO",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -975,6 +1039,7 @@
     "5": [
       {
         "gameId": "2026_05_TB_DAL",
+        "spreadLine": 9.5,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -990,6 +1055,7 @@
       },
       {
         "gameId": "2026_05_PHI_JAX",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -1005,6 +1071,7 @@
       },
       {
         "gameId": "2026_05_CHI_GB",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -1020,6 +1087,7 @@
       },
       {
         "gameId": "2026_05_CIN_MIA",
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -1035,6 +1103,7 @@
       },
       {
         "gameId": "2026_05_CLE_NYJ",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -1050,6 +1119,7 @@
       },
       {
         "gameId": "2026_05_HOU_TEN",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -1065,6 +1135,7 @@
       },
       {
         "gameId": "2026_05_IND_PIT",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -1080,6 +1151,7 @@
       },
       {
         "gameId": "2026_05_LV_NE",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -1095,6 +1167,7 @@
       },
       {
         "gameId": "2026_05_MIN_NO",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -1110,6 +1183,7 @@
       },
       {
         "gameId": "2026_05_NYG_WAS",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -1125,6 +1199,7 @@
       },
       {
         "gameId": "2026_05_DEN_LAC",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -1140,6 +1215,7 @@
       },
       {
         "gameId": "2026_05_DET_ARI",
+        "spreadLine": -5.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -1155,6 +1231,7 @@
       },
       {
         "gameId": "2026_05_SF_SEA",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -1170,6 +1247,7 @@
       },
       {
         "gameId": "2026_05_BAL_ATL",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -1185,6 +1263,7 @@
       },
       {
         "gameId": "2026_05_BUF_LA",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -1202,6 +1281,7 @@
     "6": [
       {
         "gameId": "2026_06_SEA_DEN",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -1217,6 +1297,7 @@
       },
       {
         "gameId": "2026_06_HOU_JAX",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -1232,6 +1313,7 @@
       },
       {
         "gameId": "2026_06_BAL_CLE",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -1247,6 +1329,7 @@
       },
       {
         "gameId": "2026_06_CAR_PHI",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -1262,6 +1345,7 @@
       },
       {
         "gameId": "2026_06_CHI_ATL",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -1277,6 +1361,7 @@
       },
       {
         "gameId": "2026_06_NO_NYG",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -1292,6 +1377,7 @@
       },
       {
         "gameId": "2026_06_NYJ_NE",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -1307,6 +1393,7 @@
       },
       {
         "gameId": "2026_06_PIT_TB",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -1322,6 +1409,7 @@
       },
       {
         "gameId": "2026_06_TEN_IND",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -1337,6 +1425,7 @@
       },
       {
         "gameId": "2026_06_ARI_LA",
+        "spreadLine": 12.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -1352,6 +1441,7 @@
       },
       {
         "gameId": "2026_06_BUF_LV",
+        "spreadLine": -5.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -1367,6 +1457,7 @@
       },
       {
         "gameId": "2026_06_LAC_KC",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -1382,6 +1473,7 @@
       },
       {
         "gameId": "2026_06_DAL_GB",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -1397,6 +1489,7 @@
       },
       {
         "gameId": "2026_06_WAS_SF",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -1414,6 +1507,7 @@
     "7": [
       {
         "gameId": "2026_07_NE_CHI",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -1429,6 +1523,7 @@
       },
       {
         "gameId": "2026_07_PIT_NO",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -1444,6 +1539,7 @@
       },
       {
         "gameId": "2026_07_CIN_BAL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -1459,6 +1555,7 @@
       },
       {
         "gameId": "2026_07_CLE_TEN",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -1474,6 +1571,7 @@
       },
       {
         "gameId": "2026_07_IND_MIN",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -1489,6 +1587,7 @@
       },
       {
         "gameId": "2026_07_MIA_NYJ",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -1504,6 +1603,7 @@
       },
       {
         "gameId": "2026_07_NYG_HOU",
+        "spreadLine": 10.0,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -1519,6 +1619,7 @@
       },
       {
         "gameId": "2026_07_SF_ATL",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -1534,6 +1635,7 @@
       },
       {
         "gameId": "2026_07_TB_CAR",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -1549,6 +1651,7 @@
       },
       {
         "gameId": "2026_07_DEN_ARI",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -1564,6 +1667,7 @@
       },
       {
         "gameId": "2026_07_GB_DET",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -1579,6 +1683,7 @@
       },
       {
         "gameId": "2026_07_LA_LV",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -1594,6 +1699,7 @@
       },
       {
         "gameId": "2026_07_KC_SEA",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -1609,6 +1715,7 @@
       },
       {
         "gameId": "2026_07_DAL_PHI",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -1626,6 +1733,7 @@
     "8": [
       {
         "gameId": "2026_08_CAR_GB",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -1641,6 +1749,7 @@
       },
       {
         "gameId": "2026_08_ARI_DAL",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -1656,6 +1765,7 @@
       },
       {
         "gameId": "2026_08_ATL_TB",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -1671,6 +1781,7 @@
       },
       {
         "gameId": "2026_08_BAL_BUF",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -1686,6 +1797,7 @@
       },
       {
         "gameId": "2026_08_CLE_PIT",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -1701,6 +1813,7 @@
       },
       {
         "gameId": "2026_08_IND_JAX",
+        "spreadLine": 10.0,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -1716,6 +1829,7 @@
       },
       {
         "gameId": "2026_08_LV_NYJ",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -1731,6 +1845,7 @@
       },
       {
         "gameId": "2026_08_MIN_DET",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -1746,6 +1861,7 @@
       },
       {
         "gameId": "2026_08_TEN_CIN",
+        "spreadLine": 13.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -1761,6 +1877,7 @@
       },
       {
         "gameId": "2026_08_LAC_LA",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -1776,6 +1893,7 @@
       },
       {
         "gameId": "2026_08_KC_DEN",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -1791,6 +1909,7 @@
       },
       {
         "gameId": "2026_08_NE_MIA",
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -1806,6 +1925,7 @@
       },
       {
         "gameId": "2026_08_PHI_WAS",
+        "spreadLine": 6.0,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -1821,6 +1941,7 @@
       },
       {
         "gameId": "2026_08_CHI_SEA",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -1838,6 +1959,7 @@
     "9": [
       {
         "gameId": "2026_09_JAX_BAL",
+        "spreadLine": -8.5,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -1853,6 +1975,7 @@
       },
       {
         "gameId": "2026_09_CIN_ATL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -1868,6 +1991,7 @@
       },
       {
         "gameId": "2026_09_CLE_NO",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -1883,6 +2007,7 @@
       },
       {
         "gameId": "2026_09_DAL_IND",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -1898,6 +2023,7 @@
       },
       {
         "gameId": "2026_09_DEN_CAR",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -1913,6 +2039,7 @@
       },
       {
         "gameId": "2026_09_DET_MIA",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -1928,6 +2055,7 @@
       },
       {
         "gameId": "2026_09_LA_WAS",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -1943,6 +2071,7 @@
       },
       {
         "gameId": "2026_09_NYG_PHI",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -1958,6 +2087,7 @@
       },
       {
         "gameId": "2026_09_NYJ_KC",
+        "spreadLine": 9.5,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -1973,6 +2103,7 @@
       },
       {
         "gameId": "2026_09_HOU_LAC",
+        "spreadLine": -5.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -1988,6 +2119,7 @@
       },
       {
         "gameId": "2026_09_ARI_SEA",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -2003,6 +2135,7 @@
       },
       {
         "gameId": "2026_09_GB_NE",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -2018,6 +2151,7 @@
       },
       {
         "gameId": "2026_09_LV_SF",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -2033,6 +2167,7 @@
       },
       {
         "gameId": "2026_09_TB_CHI",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -2048,6 +2183,7 @@
       },
       {
         "gameId": "2026_09_BUF_MIN",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -2065,6 +2201,7 @@
     "10": [
       {
         "gameId": "2026_10_WAS_NYG",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -2080,6 +2217,7 @@
       },
       {
         "gameId": "2026_10_NE_DET",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -2095,6 +2233,7 @@
       },
       {
         "gameId": "2026_10_BUF_NYJ",
+        "spreadLine": -8.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -2110,6 +2249,7 @@
       },
       {
         "gameId": "2026_10_CAR_NO",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -2125,6 +2265,7 @@
       },
       {
         "gameId": "2026_10_HOU_CLE",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -2140,6 +2281,7 @@
       },
       {
         "gameId": "2026_10_JAX_TEN",
+        "spreadLine": -10.5,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -2155,6 +2297,7 @@
       },
       {
         "gameId": "2026_10_KC_ATL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -2170,6 +2313,7 @@
       },
       {
         "gameId": "2026_10_MIA_IND",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -2185,6 +2329,7 @@
       },
       {
         "gameId": "2026_10_MIN_GB",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -2200,6 +2345,7 @@
       },
       {
         "gameId": "2026_10_LA_ARI",
+        "spreadLine": -10.0,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -2215,6 +2361,7 @@
       },
       {
         "gameId": "2026_10_SEA_LV",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -2230,6 +2377,7 @@
       },
       {
         "gameId": "2026_10_SF_DAL",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -2245,6 +2393,7 @@
       },
       {
         "gameId": "2026_10_PIT_CIN",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -2260,6 +2409,7 @@
       },
       {
         "gameId": "2026_10_LAC_BAL",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -2277,6 +2427,7 @@
     "11": [
       {
         "gameId": "2026_11_IND_HOU",
+        "spreadLine": 12.5,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -2292,6 +2443,7 @@
       },
       {
         "gameId": "2026_11_ARI_KC",
+        "spreadLine": 15.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -2307,6 +2459,7 @@
       },
       {
         "gameId": "2026_11_BAL_CAR",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -2322,6 +2475,7 @@
       },
       {
         "gameId": "2026_11_MIA_BUF",
+        "spreadLine": 16.5,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -2337,6 +2491,7 @@
       },
       {
         "gameId": "2026_11_NO_CHI",
+        "spreadLine": 11.5,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -2352,6 +2507,7 @@
       },
       {
         "gameId": "2026_11_PIT_PHI",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -2367,6 +2523,7 @@
       },
       {
         "gameId": "2026_11_TB_DET",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -2382,6 +2539,7 @@
       },
       {
         "gameId": "2026_11_TEN_DAL",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -2397,6 +2555,7 @@
       },
       {
         "gameId": "2026_11_NYJ_LAC",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -2412,6 +2571,7 @@
       },
       {
         "gameId": "2026_11_JAX_NYG",
+        "spreadLine": -6.0,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -2427,6 +2587,7 @@
       },
       {
         "gameId": "2026_11_LV_DEN",
+        "spreadLine": 11.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -2442,6 +2603,7 @@
       },
       {
         "gameId": "2026_11_MIN_SF",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -2457,6 +2619,7 @@
       },
       {
         "gameId": "2026_11_CIN_WAS",
+        "spreadLine": -6.0,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -2474,6 +2637,7 @@
     "12": [
       {
         "gameId": "2026_12_GB_LA",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -2489,6 +2653,7 @@
       },
       {
         "gameId": "2026_12_CHI_DET",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -2504,6 +2669,7 @@
       },
       {
         "gameId": "2026_12_PHI_DAL",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -2519,6 +2685,7 @@
       },
       {
         "gameId": "2026_12_KC_BUF",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -2534,6 +2701,7 @@
       },
       {
         "gameId": "2026_12_DEN_PIT",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -2549,6 +2717,7 @@
       },
       {
         "gameId": "2026_12_ATL_MIN",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -2564,6 +2733,7 @@
       },
       {
         "gameId": "2026_12_BAL_HOU",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -2579,6 +2749,7 @@
       },
       {
         "gameId": "2026_12_NO_CIN",
+        "spreadLine": 9.5,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -2594,6 +2765,7 @@
       },
       {
         "gameId": "2026_12_NYG_IND",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -2609,6 +2781,7 @@
       },
       {
         "gameId": "2026_12_NYJ_MIA",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -2624,6 +2797,7 @@
       },
       {
         "gameId": "2026_12_TEN_JAX",
+        "spreadLine": 13.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -2639,6 +2813,7 @@
       },
       {
         "gameId": "2026_12_NE_LAC",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -2654,6 +2829,7 @@
       },
       {
         "gameId": "2026_12_SEA_SF",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -2669,6 +2845,7 @@
       },
       {
         "gameId": "2026_12_WAS_ARI",
+        "spreadLine": -6.0,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -2684,6 +2861,7 @@
       },
       {
         "gameId": "2026_12_LV_CLE",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -2699,6 +2877,7 @@
       },
       {
         "gameId": "2026_12_CAR_TB",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -2716,6 +2895,7 @@
     "13": [
       {
         "gameId": "2026_13_KC_LA",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -2731,6 +2911,7 @@
       },
       {
         "gameId": "2026_13_CIN_CLE",
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -2746,6 +2927,7 @@
       },
       {
         "gameId": "2026_13_DET_ATL",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -2761,6 +2943,7 @@
       },
       {
         "gameId": "2026_13_GB_NO",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -2776,6 +2959,7 @@
       },
       {
         "gameId": "2026_13_JAX_CHI",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -2791,6 +2975,7 @@
       },
       {
         "gameId": "2026_13_LAC_TB",
+        "spreadLine": 6.0,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -2806,6 +2991,7 @@
       },
       {
         "gameId": "2026_13_SF_NYG",
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -2821,6 +3007,7 @@
       },
       {
         "gameId": "2026_13_WAS_TEN",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -2836,6 +3023,7 @@
       },
       {
         "gameId": "2026_13_MIA_DEN",
+        "spreadLine": 16.5,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -2851,6 +3039,7 @@
       },
       {
         "gameId": "2026_13_PHI_ARI",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -2866,6 +3055,7 @@
       },
       {
         "gameId": "2026_13_BUF_NE",
+        "spreadLine": -8.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -2881,6 +3071,7 @@
       },
       {
         "gameId": "2026_13_CAR_MIN",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -2896,6 +3087,7 @@
       },
       {
         "gameId": "2026_13_HOU_PIT",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -2911,6 +3103,7 @@
       },
       {
         "gameId": "2026_13_DAL_SEA",
+        "spreadLine": 5.5,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -2928,6 +3121,7 @@
     "14": [
       {
         "gameId": "2026_14_MIN_NE",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -2943,6 +3137,7 @@
       },
       {
         "gameId": "2026_14_ATL_CLE",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -2958,6 +3153,7 @@
       },
       {
         "gameId": "2026_14_CHI_MIA",
+        "spreadLine": -16.5,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -2973,6 +3169,7 @@
       },
       {
         "gameId": "2026_14_DEN_NYJ",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -2988,6 +3185,7 @@
       },
       {
         "gameId": "2026_14_HOU_WAS",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -3003,6 +3201,7 @@
       },
       {
         "gameId": "2026_14_IND_PHI",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -3018,6 +3217,7 @@
       },
       {
         "gameId": "2026_14_KC_CIN",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -3033,6 +3233,7 @@
       },
       {
         "gameId": "2026_14_NO_CAR",
+        "spreadLine": 6.0,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -3048,6 +3249,7 @@
       },
       {
         "gameId": "2026_14_TB_BAL",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -3063,6 +3265,7 @@
       },
       {
         "gameId": "2026_14_TEN_DET",
+        "spreadLine": 9.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -3078,6 +3281,7 @@
       },
       {
         "gameId": "2026_14_LAC_LV",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -3093,6 +3297,7 @@
       },
       {
         "gameId": "2026_14_LA_SF",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -3108,6 +3313,7 @@
       },
       {
         "gameId": "2026_14_NYG_SEA",
+        "spreadLine": 9.5,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -3123,6 +3329,7 @@
       },
       {
         "gameId": "2026_14_BUF_GB",
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -3138,6 +3345,7 @@
       },
       {
         "gameId": "2026_14_PIT_JAX",
+        "spreadLine": 5.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -3155,6 +3363,7 @@
     "15": [
       {
         "gameId": "2026_15_SF_LAC",
+        "spreadLine": -9.5,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -3170,6 +3379,7 @@
       },
       {
         "gameId": "2026_15_SEA_PHI",
+        "spreadLine": -11.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -3185,6 +3395,7 @@
       },
       {
         "gameId": "2026_15_CHI_BUF",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -3200,6 +3411,7 @@
       },
       {
         "gameId": "2026_15_ATL_WAS",
+        "spreadLine": 5.5,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -3215,6 +3427,7 @@
       },
       {
         "gameId": "2026_15_BAL_PIT",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -3230,6 +3443,7 @@
       },
       {
         "gameId": "2026_15_CIN_CAR",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -3245,6 +3459,7 @@
       },
       {
         "gameId": "2026_15_CLE_NYG",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -3260,6 +3475,7 @@
       },
       {
         "gameId": "2026_15_IND_TEN",
+        "spreadLine": 1.5,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -3275,6 +3491,7 @@
       },
       {
         "gameId": "2026_15_JAX_HOU",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -3290,6 +3507,7 @@
       },
       {
         "gameId": "2026_15_MIA_GB",
+        "spreadLine": 13.5,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -3305,6 +3523,7 @@
       },
       {
         "gameId": "2026_15_NO_TB",
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -3320,6 +3539,7 @@
       },
       {
         "gameId": "2026_15_NYJ_ARI",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -3335,6 +3555,7 @@
       },
       {
         "gameId": "2026_15_DAL_LA",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -3350,6 +3571,7 @@
       },
       {
         "gameId": "2026_15_DEN_LV",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -3365,6 +3587,7 @@
       },
       {
         "gameId": "2026_15_DET_MIN",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -3380,6 +3603,7 @@
       },
       {
         "gameId": "2026_15_NE_KC",
+        "spreadLine": 10.5,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -3397,6 +3621,7 @@
     "16": [
       {
         "gameId": "2026_16_HOU_PHI",
+        "spreadLine": -6.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -3412,6 +3637,7 @@
       },
       {
         "gameId": "2026_16_GB_CHI",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "GB",
           "name": "Green Bay Packers"
@@ -3427,6 +3653,7 @@
       },
       {
         "gameId": "2026_16_BUF_DEN",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -3442,6 +3669,7 @@
       },
       {
         "gameId": "2026_16_LA_SEA",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -3457,6 +3685,7 @@
       },
       {
         "gameId": "2026_16_CIN_IND",
+        "spreadLine": -9.5,
         "away": {
           "abbreviation": "CIN",
           "name": "Cincinnati Bengals"
@@ -3472,6 +3701,7 @@
       },
       {
         "gameId": "2026_16_WAS_MIN",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -3487,6 +3717,7 @@
       },
       {
         "gameId": "2026_16_ARI_NO",
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "ARI",
           "name": "Arizona Cardinals"
@@ -3502,6 +3733,7 @@
       },
       {
         "gameId": "2026_16_CAR_PIT",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "CAR",
           "name": "Carolina Panthers"
@@ -3517,6 +3749,7 @@
       },
       {
         "gameId": "2026_16_CLE_BAL",
+        "spreadLine": 3.0,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -3532,6 +3765,7 @@
       },
       {
         "gameId": "2026_16_LAC_MIA",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -3547,6 +3781,7 @@
       },
       {
         "gameId": "2026_16_NE_NYJ",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "NE",
           "name": "New England Patriots"
@@ -3562,6 +3797,7 @@
       },
       {
         "gameId": "2026_16_TB_ATL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -3577,6 +3813,7 @@
       },
       {
         "gameId": "2026_16_TEN_LV",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
@@ -3592,6 +3829,7 @@
       },
       {
         "gameId": "2026_16_SF_KC",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -3607,6 +3845,7 @@
       },
       {
         "gameId": "2026_16_JAX_DAL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -3622,6 +3861,7 @@
       },
       {
         "gameId": "2026_16_NYG_DET",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -3639,6 +3879,7 @@
     "17": [
       {
         "gameId": "2026_17_BAL_CIN",
+        "spreadLine": 8.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -3654,6 +3895,7 @@
       },
       {
         "gameId": "2026_17_WAS_JAX",
+        "spreadLine": 7.0,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -3669,6 +3911,7 @@
       },
       {
         "gameId": "2026_17_KC_LAC",
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -3684,6 +3927,7 @@
       },
       {
         "gameId": "2026_17_BUF_MIA",
+        "spreadLine": -14.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -3699,6 +3943,7 @@
       },
       {
         "gameId": "2026_17_IND_CLE",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "IND",
           "name": "Indianapolis Colts"
@@ -3714,6 +3959,7 @@
       },
       {
         "gameId": "2026_17_LA_TB",
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "LA",
           "name": "Los Angeles Rams"
@@ -3729,6 +3975,7 @@
       },
       {
         "gameId": "2026_17_MIN_NYJ",
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "MIN",
           "name": "Minnesota Vikings"
@@ -3744,6 +3991,7 @@
       },
       {
         "gameId": "2026_17_NO_ATL",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "NO",
           "name": "New Orleans Saints"
@@ -3759,6 +4007,7 @@
       },
       {
         "gameId": "2026_17_NYG_DAL",
+        "spreadLine": 2.5,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -3774,6 +4023,7 @@
       },
       {
         "gameId": "2026_17_PIT_TEN",
+        "spreadLine": -1.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -3789,6 +4039,7 @@
       },
       {
         "gameId": "2026_17_SEA_CAR",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -3804,6 +4055,7 @@
       },
       {
         "gameId": "2026_17_LV_ARI",
+        "spreadLine": -6.0,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -3819,6 +4071,7 @@
       },
       {
         "gameId": "2026_17_DET_CHI",
+        "spreadLine": 4.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -3834,6 +4087,7 @@
       },
       {
         "gameId": "2026_17_PHI_SF",
+        "spreadLine": 17.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -3849,6 +4103,7 @@
       },
       {
         "gameId": "2026_17_DEN_NE",
+        "spreadLine": -3.0,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
@@ -3864,6 +4119,7 @@
       },
       {
         "gameId": "2026_17_HOU_GB",
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "HOU",
           "name": "Houston Texans"
@@ -3881,6 +4137,7 @@
     "18": [
       {
         "gameId": "2026_18_ATL_CAR",
+        "spreadLine": null,
         "away": {
           "abbreviation": "ATL",
           "name": "Atlanta Falcons"
@@ -3896,6 +4153,7 @@
       },
       {
         "gameId": "2026_18_CHI_MIN",
+        "spreadLine": null,
         "away": {
           "abbreviation": "CHI",
           "name": "Chicago Bears"
@@ -3911,6 +4169,7 @@
       },
       {
         "gameId": "2026_18_CLE_CIN",
+        "spreadLine": null,
         "away": {
           "abbreviation": "CLE",
           "name": "Cleveland Browns"
@@ -3926,6 +4185,7 @@
       },
       {
         "gameId": "2026_18_DAL_WAS",
+        "spreadLine": null,
         "away": {
           "abbreviation": "DAL",
           "name": "Dallas Cowboys"
@@ -3941,6 +4201,7 @@
       },
       {
         "gameId": "2026_18_DET_GB",
+        "spreadLine": null,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -3956,6 +4217,7 @@
       },
       {
         "gameId": "2026_18_JAX_IND",
+        "spreadLine": null,
         "away": {
           "abbreviation": "JAX",
           "name": "Jacksonville Jaguars"
@@ -3971,6 +4233,7 @@
       },
       {
         "gameId": "2026_18_LAC_DEN",
+        "spreadLine": null,
         "away": {
           "abbreviation": "LAC",
           "name": "Los Angeles Chargers"
@@ -3986,6 +4249,7 @@
       },
       {
         "gameId": "2026_18_LV_KC",
+        "spreadLine": null,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -4001,6 +4265,7 @@
       },
       {
         "gameId": "2026_18_MIA_NE",
+        "spreadLine": null,
         "away": {
           "abbreviation": "MIA",
           "name": "Miami Dolphins"
@@ -4016,6 +4281,7 @@
       },
       {
         "gameId": "2026_18_NYJ_BUF",
+        "spreadLine": null,
         "away": {
           "abbreviation": "NYJ",
           "name": "New York Jets"
@@ -4031,6 +4297,7 @@
       },
       {
         "gameId": "2026_18_PHI_NYG",
+        "spreadLine": null,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
@@ -4046,6 +4313,7 @@
       },
       {
         "gameId": "2026_18_PIT_BAL",
+        "spreadLine": null,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -4061,6 +4329,7 @@
       },
       {
         "gameId": "2026_18_SEA_LA",
+        "spreadLine": null,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -4076,6 +4345,7 @@
       },
       {
         "gameId": "2026_18_SF_ARI",
+        "spreadLine": null,
         "away": {
           "abbreviation": "SF",
           "name": "San Francisco 49ers"
@@ -4091,6 +4361,7 @@
       },
       {
         "gameId": "2026_18_TB_NO",
+        "spreadLine": null,
         "away": {
           "abbreviation": "TB",
           "name": "Tampa Bay Buccaneers"
@@ -4106,6 +4377,7 @@
       },
       {
         "gameId": "2026_18_TEN_HOU",
+        "spreadLine": null,
         "away": {
           "abbreviation": "TEN",
           "name": "Tennessee Titans"
