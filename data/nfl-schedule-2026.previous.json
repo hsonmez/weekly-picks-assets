@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-12-28T17:16:30Z",
+  "generatedAt": "2026-12-28T17:47:37Z",
   "weeks": {
     "1": [
       {
@@ -3879,7 +3879,7 @@
     "17": [
       {
         "gameId": "2026_17_BAL_CIN",
-        "spreadLine": 8.5,
+        "spreadLine": 7.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -3927,7 +3927,7 @@
       },
       {
         "gameId": "2026_17_BUF_MIA",
-        "spreadLine": -14.5,
+        "spreadLine": -16.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
