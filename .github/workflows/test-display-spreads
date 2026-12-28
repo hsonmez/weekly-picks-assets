@@ -1,0 +1,33 @@
+name: Test display spreads
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/display-spreads
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/test-display-spreads.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Run schedule and spread tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out feature branch
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run all schedule tests
+        run: python -m unittest discover -s tests -v
