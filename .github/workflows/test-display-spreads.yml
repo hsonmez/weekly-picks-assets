@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   test:
-    name: Run schedule and spread tests
+    name: Test and build staging schedule
     runs-on: ubuntu-latest
 
     steps:
@@ -31,3 +31,86 @@ jobs:
 
       - name: Run all schedule tests
         run: python -m unittest discover -s tests -v
+
+      - name: Download nflverse schedule
+        run: |
+          curl \
+            --fail \
+            --location \
+            --retry 3 \
+            --retry-all-errors \
+            --output "${RUNNER_TEMP}/nflverse-games.csv" \
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+
+      - name: Build staging schedule
+        run: |
+          mkdir -p "${RUNNER_TEMP}/spread-staging"
+
+          python scripts/build_schedule.py \
+            --input "${RUNNER_TEMP}/nflverse-games.csv" \
+            --season 2026 \
+            --current "${RUNNER_TEMP}/spread-staging/nfl-schedule-2026.json" \
+            --previous "${RUNNER_TEMP}/spread-staging/nfl-schedule-2026.previous.json"
+
+      - name: Verify spread fields
+        run: |
+          python - <<'PY'
+          import json
+          import math
+          import os
+          from pathlib import Path
+
+          path = (
+              Path(os.environ["RUNNER_TEMP"])
+              / "spread-staging"
+              / "nfl-schedule-2026.json"
+          )
+
+          schedule = json.loads(
+              path.read_text(encoding="utf-8")
+          )
+
+          games = [
+              game
+              for week in schedule["weeks"].values()
+              for game in week
+          ]
+
+          available = 0
+
+          for game in games:
+              if "spreadLine" not in game:
+                  raise ValueError(
+                      f"Missing spreadLine: {game['gameId']}"
+                  )
+
+              value = game["spreadLine"]
+
+              if value is None:
+                  continue
+
+              if (
+                  isinstance(value, bool)
+                  or not isinstance(value, (int, float))
+                  or not math.isfinite(value)
+              ):
+                  raise ValueError(
+                      f"Invalid spreadLine: {game['gameId']}"
+                  )
+
+              available += 1
+
+          print(
+              f"Verified {len(games)} games; "
+              f"{available} have spreads and "
+              f"{len(games) - available} are unavailable."
+          )
+          PY
+
+      - name: Upload staging schedule artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-schedule-spreads
+          path: ${{ runner.temp }}/spread-staging/nfl-schedule-2026.json
+          if-no-files-found: error
+          retention-days: 7
