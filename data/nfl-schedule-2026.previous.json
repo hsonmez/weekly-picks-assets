@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-12-29T19:57:08Z",
+  "generatedAt": "2026-12-30T06:24:21Z",
   "weeks": {
     "1": [
       {
@@ -3879,7 +3879,7 @@
     "17": [
       {
         "gameId": "2026_17_BAL_CIN",
-        "spreadLine": 8.5,
+        "spreadLine": 10.5,
         "away": {
           "abbreviation": "BAL",
           "name": "Baltimore Ravens"
@@ -3927,7 +3927,7 @@
       },
       {
         "gameId": "2026_17_BUF_MIA",
-        "spreadLine": -16.5,
+        "spreadLine": -17.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -4023,7 +4023,7 @@
       },
       {
         "gameId": "2026_17_PIT_TEN",
-        "spreadLine": -1.5,
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "PIT",
           "name": "Pittsburgh Steelers"
@@ -4039,7 +4039,7 @@
       },
       {
         "gameId": "2026_17_SEA_CAR",
-        "spreadLine": -3.0,
+        "spreadLine": -3.5,
         "away": {
           "abbreviation": "SEA",
           "name": "Seattle Seahawks"
@@ -4055,7 +4055,7 @@
       },
       {
         "gameId": "2026_17_LV_ARI",
-        "spreadLine": -5.5,
+        "spreadLine": -6.0,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -4071,7 +4071,7 @@
       },
       {
         "gameId": "2026_17_DET_CHI",
-        "spreadLine": 4.5,
+        "spreadLine": 5.5,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
@@ -4103,7 +4103,7 @@
       },
       {
         "gameId": "2026_17_DEN_NE",
-        "spreadLine": -3.0,
+        "spreadLine": -2.5,
         "away": {
           "abbreviation": "DEN",
           "name": "Denver Broncos"
