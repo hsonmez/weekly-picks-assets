@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-12-29T07:05:43Z",
+  "generatedAt": "2026-12-29T19:57:08Z",
   "weeks": {
     "1": [
       {
@@ -3895,7 +3895,7 @@
       },
       {
         "gameId": "2026_17_WAS_JAX",
-        "spreadLine": 7.0,
+        "spreadLine": 6.5,
         "away": {
           "abbreviation": "WAS",
           "name": "Washington Commanders"
@@ -3911,7 +3911,7 @@
       },
       {
         "gameId": "2026_17_KC_LAC",
-        "spreadLine": -7.0,
+        "spreadLine": -7.5,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -3927,7 +3927,7 @@
       },
       {
         "gameId": "2026_17_BUF_MIA",
-        "spreadLine": -17.5,
+        "spreadLine": -16.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
@@ -4007,7 +4007,7 @@
       },
       {
         "gameId": "2026_17_NYG_DAL",
-        "spreadLine": 3.0,
+        "spreadLine": 3.5,
         "away": {
           "abbreviation": "NYG",
           "name": "New York Giants"
@@ -4087,7 +4087,7 @@
       },
       {
         "gameId": "2026_17_PHI_SF",
-        "spreadLine": 17.5,
+        "spreadLine": 16.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
