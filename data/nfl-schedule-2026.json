@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2026-12-31T19:50:07Z",
+  "generatedAt": "2027-01-01T06:46:42Z",
   "weeks": {
     "1": [
       {
@@ -4055,7 +4055,7 @@
       },
       {
         "gameId": "2026_17_LV_ARI",
-        "spreadLine": -5.5,
+        "spreadLine": -4.5,
         "away": {
           "abbreviation": "LV",
           "name": "Las Vegas Raiders"
@@ -4087,7 +4087,7 @@
       },
       {
         "gameId": "2026_17_PHI_SF",
-        "spreadLine": 16.5,
+        "spreadLine": 15.5,
         "away": {
           "abbreviation": "PHI",
           "name": "Philadelphia Eagles"
