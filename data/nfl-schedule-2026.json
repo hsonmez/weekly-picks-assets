@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2027-01-01T06:46:42Z",
+  "generatedAt": "2027-01-01T19:47:54Z",
   "weeks": {
     "1": [
       {
@@ -4071,7 +4071,7 @@
       },
       {
         "gameId": "2026_17_DET_CHI",
-        "spreadLine": 5.5,
+        "spreadLine": 6.0,
         "away": {
           "abbreviation": "DET",
           "name": "Detroit Lions"
