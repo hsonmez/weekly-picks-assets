@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "season": 2026,
   "source": "nflverse",
-  "generatedAt": "2027-01-01T19:47:54Z",
+  "generatedAt": "2027-01-02T06:01:41Z",
   "weeks": {
     "1": [
       {
@@ -3911,7 +3911,7 @@
       },
       {
         "gameId": "2026_17_KC_LAC",
-        "spreadLine": -7.5,
+        "spreadLine": -7.0,
         "away": {
           "abbreviation": "KC",
           "name": "Kansas City Chiefs"
@@ -3927,7 +3927,7 @@
       },
       {
         "gameId": "2026_17_BUF_MIA",
-        "spreadLine": -16.5,
+        "spreadLine": -15.5,
         "away": {
           "abbreviation": "BUF",
           "name": "Buffalo Bills"
